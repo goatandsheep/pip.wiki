@@ -13,7 +13,7 @@ The 2 main types of video content are:
 
 ### OpenShot
 
-OpenShot is a fantastic 
+OpenShot is a fantastic Open Source platform for video editing. It works on Linux, MacOS, and Windows. It also can remove backgrounds using a chroma key such as a green screen and allows for multiple video channels to be used in any size or position. This makes it customizable for multiple purposes. OpenShot allows for an unlimited number of video channels to be used as long as your computer can handle it.
 
 ## Live
 
