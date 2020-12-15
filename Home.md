@@ -37,6 +37,10 @@ A stream deck is a way to switch between multiple video layouts for live video, 
 
 OpenShot is a fantastic Open Source application for video editing. It works on Linux, MacOS, and Windows. It also can remove backgrounds using a chroma key such as a green screen and allows for multiple video channels to be used in any size or position. This makes it customizable for multiple purposes. OpenShot allows for an unlimited number of video channels to be used as long as your computer can handle it.
 
+### Adobe Premiere Project
+
+Adobe Premiere is an incredibly powerful tool for video editing. It is not free, but has great sharing features as it is connected to Adobe Project Cloud. Adobe has decent discounts for non-profits. [How to use Premiere](https://www.youtube.com/watch?v=oPE6btR15jk). [How to use premiere projects](https://www.youtube.com/watch?v=-MHbGiGL1to).
+
 ## Live
 
 ### LightStream
