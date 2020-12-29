@@ -1,6 +1,6 @@
 Welcome to the PIP wiki!
 
-This is where we'll be documenting the methods of adding Picture-In-Picture interpreters to your video stream. Most of the softwares recommended are open source, but not all are.
+Methods of adding Picture-In-Picture interpreters to your video stream. Our goal is to make sure any content can be accessible by the deaf and hard hearing communities. Adding interpreters to a feed in an easy way to achieve this goal. A number of application packages recommended here are open source others are not, but they will be noted as they are documented.
 
 ## Definitions
 
@@ -8,14 +8,14 @@ This is where we'll be documenting the methods of adding Picture-In-Picture inte
 
 The 2 main types of video content are:
 
-* **On-demand**: videos that are saved and consumed at indefinitely later times. They are processed altogether as files
-* **Live**: video that is filmed as it is happening. Processing must happen on the fly instead of in advance
+* **On-demand**: videos that were previously created, edited, saved and consumed indefinitely over time. When adding a PIP video to those, they are processed altogether as files.
+* **Live**: video that is filmed / streamed in real-time. Processing of adding an additional stream, must happen on the fly instead of in advance.
 
 ### Cloud vs Desktop
 
-Another category to look at when looking for good software for PIP processing is whether to use cloud-based or desktop software. This really depends on a couple factors. If you have a distributed team, cloud software is almost always best. That means if you cannot simply hand files over with a hard drive at a moment's notice. Cloud software always comes with an added cost. It isn't always a large cost, but is free. The convenience is generally worth it though the setup can be timely.
+Another category to look at when looking for a PIP processing application is whether to use cloud-based or desktop software. This really depends on a couple factors. If you have a distributed team, cloud software is always best. Specially if you cannot hand files over with a hard drive at a moment's notice. Cloud software always comes with an added cost. It isn't always a large cost, but isn't free. The convenience is generally worth it though the setup can be timely.
 
-A desktop-based setup is sufficient if you are processing on-demand videos and you either are working alone or have a cloud-based system for sharing assets. You should also have a decent internet download / upload bandwidth. It can be used in other instances and this will show you how, but it is not recommended. If you want to use it for live, it is recommended that you get 2nd computer for processing the videos on which you use OBS Studio or ManyCam.
+A desktop-based setup is sufficient if you are processing on-demand videos and you either are working alone or have a cloud-based system for sharing assets. You should also have a decent internet download / upload bandwidth. It can be used in other instances and this will show you how, but it is not recommended. If you want to use it for live, it is recommended that you get 2nd computer for processing the videos on which you use Open Broadcaster Software (OBS) Studio or ManyCam.
 
 A cloud-based setup is good for almost every situation out there. There are services that handle live video streams and on-demand video solutions exist with Virtual Desktops outlined on the AWS page. An on-demand platform is on its way.
 
@@ -53,4 +53,5 @@ A paid desktop software that creates a virtual webcam for any existing live stre
 
 ### OBS Studio
 
-An open source desktop software that creates a virtual webcam for any existing live streaming platform. It has chroma key support. It allows you to stream from RTMP streaming links, but for RTMP video ingestion, you'll have to set it up yourself with code. It has a stream deck, but it is a named switcher without preview so you'll need to memorize the scene names.
+An open source desktop software that creates a virtual webcam for any existing live streaming platform. It has chroma key support. It allows you to stream from RTMP streaming links, but for RTMP video ingestion, you'll have to set it up yourself with code. It has a stream deck, but it is a named switcher without preview so you'll need to memorize the scene names. It is a free and open-source cross-platform streaming and recording program built 
+with Qt and maintained by the OBS Project. As of 2016, the software is now referred to as OBS Studio. There are versions of OBS Studio available for Microsoft Windows, macOS, and Linux distributions. 
